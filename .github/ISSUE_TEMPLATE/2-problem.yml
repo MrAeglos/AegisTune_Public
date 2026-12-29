@@ -1,0 +1,28 @@
+name: Problem or question · Problema o domanda
+description: Something does not work, or you want to ask · Qualcosa non va, o vuoi chiedere
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public: remove names and personal folders from texts and pictures.
+        Questa pagina è pubblica: togli nomi e cartelle personali da testi e immagini.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens · Che cosa succede
+      description: What you did, what you expected, what you saw. · Che cosa hai fatto, che cosa ti aspettavi, che cosa hai visto.
+    validations:
+      required: true
+  - type: textarea
+    id: info
+    attributes:
+      label: Information for support · Informazioni per l'assistenza
+      description: >-
+        In AegisTune open Settings, press "Copy the information for support" and paste it here: version, Windows, PC components and the last crash, without names or serial numbers.
+        If AegisTune does not open, write your Windows version, CPU and graphics card, and paste C:\ProgramData\AegisTune\crash.txt if it exists. ·
+        In AegisTune apri Impostazioni, premi «Copia le informazioni per l'assistenza» e incollale qui: versione, Windows, componenti del PC e ultimo blocco, senza nomi né numeri di serie.
+        Se AegisTune non si apre, scrivi versione di Windows, processore e scheda video, e incolla C:\ProgramData\AegisTune\crash.txt se c'è.
+      render: text
+    validations:
+      required: true
