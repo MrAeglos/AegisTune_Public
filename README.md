@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://github.com/MrAeglos/AegisTune_Public/releases/latest"><b>⬇ Download</b></a> ·
   <a href="README.it.md">Italiano</a> ·
-  <a href="https://github.com/MrAeglos/AegisTune_Public/issues/new/choose">Ask, report, request a licence</a>
+  <a href="https://github.com/MrAeglos/AegisTune_Public/issues/new/choose">Ask a question, report a problem</a>
 </p>
 
 ![AegisTune, one-click optimize](img/home.png)
@@ -67,13 +67,13 @@ Many optimizers apply a list of registry values and ask you to trust them. Aegis
 
 1. Download `AegisTune.exe` from the [latest release](https://github.com/MrAeglos/AegisTune_Public/releases/latest).
 2. Open it. Windows may show "Windows protected your PC". It does so with files it does not know yet, and this one has no paid code-signing certificate: it does not mean a virus was found. Choose **More info → Run anyway**, or check the file first, see below.
-3. Enter your licence, press **Optimize now**, restart, play.
+3. Request your licence from the first page. Once it arrives, press **Optimize now**, restart, play.
 
 **If there is no *Run anyway*,** Smart App Control is most likely on (Windows Security → App & browser control). It blocks every program that Microsoft does not know yet and that has no certificate, so AegisTune opens only if you turn it off. That lowers the protection of the whole PC. With the latest Windows updates you can turn it back on later, but not if optional diagnostic data is off: then Windows has to be reset. The choice is yours.
 
 **You need** Windows 10 or 11 (64-bit) and administrator rights. Debloated versions of Windows work too: AegisTune applies only what is missing and repairs the usual damage, such as disabled essential services and missing runtimes.
 
-**Licence.** AegisTune works with a personal licence tied to your PC. To ask for one, open a [licence request](https://github.com/MrAeglos/AegisTune_Public/issues/new/choose) with the PC code shown on the first page. When a licence expires, AegisTune undoes its own changes and Windows goes back to how it was. Without a licence you can still undo everything.
+**Licence.** AegisTune works with a personal licence tied to your PC. To ask for one, enter a nickname on the first page and press **Request a licence**: the request is private, and once it is accepted the licence arrives in the app and activates by itself. When a licence expires, AegisTune undoes its own changes and Windows goes back to how it was. Without a licence you can still undo everything.
 
 **Check the file.** In PowerShell, `Get-FileHash .\AegisTune.exe` must give the value at the end of the release notes, the same as in `SHA256SUMS.txt`. Upper or lower case makes no difference.
 
@@ -95,7 +95,7 @@ Many optimizers apply a list of registry values and ask you to trust them. Aegis
 
 **AMD or Intel Arc graphics?** The panels talk to the driver through the makers' official interfaces. They are new and have only been tested with a simulated driver, not on a real card yet. Every change can be undone from Restore; if something looks wrong, please [open an issue](https://github.com/MrAeglos/AegisTune_Public/issues/new/choose).
 
-**Does it send data anywhere?** No. It goes online only to look for updates, to list and download the NVIDIA driver you choose (and the program needed to unpack it), the Microsoft components your games are missing or a built-in Windows app you put back, for the network test you start and for the ping shown among the PC readings.
+**Does it send data anywhere?** Only when you request a licence: the nickname you choose and your PC code, a fingerprint of the motherboard that holds no personal data. They go to a private service, hosted on Cloudflare, that only the author can read; like any site, it also sees your IP address, which is not stored. A request is deleted as soon as the app collects the answer, and after 90 days in any case. Nothing else leaves your PC. Apart from that, AegisTune goes online only to look for the answer to your request, to look for updates, to list and download the NVIDIA driver you choose (and the program needed to unpack it), the Microsoft components your games are missing or a built-in Windows app you put back, for the network test you start and for the ping shown among the PC readings.
 
 **Is the source code here?** No. This page hosts the program, its release notes and support.
 

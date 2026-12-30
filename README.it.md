@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://github.com/MrAeglos/AegisTune_Public/releases/latest"><b>⬇ Scarica</b></a> ·
   <a href="README.md">English</a> ·
-  <a href="https://github.com/MrAeglos/AegisTune_Public/issues/new/choose">Domande, problemi, richiesta di licenza</a>
+  <a href="https://github.com/MrAeglos/AegisTune_Public/issues/new/choose">Domande e problemi</a>
 </p>
 
 ![AegisTune, Ottimizza in un clic](img/home-it.png)
@@ -67,13 +67,13 @@ Molti ottimizzatori applicano un elenco di valori e chiedono di fidarsi. AegisTu
 
 1. Scarica `AegisTune.exe` dall'[ultima versione](https://github.com/MrAeglos/AegisTune_Public/releases/latest).
 2. Aprilo. Windows può mostrare «PC protetto da Windows». Lo fa con i file che non conosce ancora, e questo non ha un certificato di firma a pagamento: non vuol dire che ha trovato un virus. Scegli **Ulteriori informazioni → Esegui comunque**, oppure controlla prima il file, vedi sotto.
-3. Inserisci la licenza, premi **Ottimizza ora**, riavvia, gioca.
+3. Chiedi la licenza dalla prima pagina. Quando arriva premi **Ottimizza ora**, riavvia, gioca.
 
 **Se *Esegui comunque* non c'è,** quasi certamente è acceso Controllo intelligente delle app, cioè Smart App Control (Sicurezza di Windows → Controllo delle app e del browser). Blocca ogni programma che Microsoft non conosce ancora e che non ha un certificato, quindi AegisTune si apre solo se lo spegni. Così però scende la protezione di tutto il PC. Con gli ultimi aggiornamenti di Windows poi si può riaccendere, ma non se i dati di diagnostica facoltativi sono spenti: in quel caso bisogna reimpostare Windows. La scelta è tua.
 
 **Serve** Windows 10 o 11 a 64 bit, con diritti di amministratore. Vanno bene anche i Windows alleggeriti: AegisTune applica solo ciò che manca e ripara i danni più comuni, come servizi essenziali spenti e componenti mancanti.
 
-**Licenza.** AegisTune funziona con una licenza personale legata al PC. Per chiederla apri una [richiesta di licenza](https://github.com/MrAeglos/AegisTune_Public/issues/new/choose) con il codice del PC che vedi nella prima pagina. Quando una licenza scade, AegisTune annulla le sue modifiche e Windows torna com'era. Senza licenza puoi comunque annullare tutto.
+**Licenza.** AegisTune funziona con una licenza personale legata al PC. Per chiederla scrivi un soprannome nella prima pagina e premi **Chiedi la licenza**: la richiesta è privata e, quando viene accettata, la licenza arriva nell'app e si attiva da sola. Quando una licenza scade, AegisTune annulla le sue modifiche e Windows torna com'era. Senza licenza puoi comunque annullare tutto.
 
 **Controllare il file.** In PowerShell, `Get-FileHash .\AegisTune.exe` deve dare il valore in fondo alle note di versione, lo stesso di `SHA256SUMS.txt`. Maiuscole e minuscole non contano.
 
@@ -95,7 +95,7 @@ Molti ottimizzatori applicano un elenco di valori e chiedono di fidarsi. AegisTu
 
 **E con una scheda AMD o Intel Arc?** I pannelli parlano con il driver attraverso le interfacce ufficiali dei produttori. Sono nuovi e provati solo con un driver simulato, non ancora su una scheda vera. Ogni modifica si annulla da Ripristino; se qualcosa non torna, [segnalalo](https://github.com/MrAeglos/AegisTune_Public/issues/new/choose).
 
-**Manda dati da qualche parte?** No. Va in rete solo per cercare gli aggiornamenti, per elencare e scaricare il driver NVIDIA che scegli (e il programma che serve ad aprirlo), i componenti Microsoft che mancano ai giochi o un'app di Windows che rimetti, per la prova della linea che avvii tu e per il ping mostrato tra i dati del PC.
+**Manda dati da qualche parte?** Solo quando chiedi la licenza: il soprannome che scegli e il codice del PC, un'impronta della scheda madre senza dati personali. Vanno a un servizio privato, ospitato da Cloudflare, che può leggere solo l'autore; come ogni sito vede anche il tuo indirizzo IP, che non viene registrato. Una richiesta si cancella appena l'app ritira la risposta, e comunque dopo 90 giorni. Nient'altro esce dal PC. Per il resto va in rete solo per cercare la risposta alla tua richiesta, per cercare gli aggiornamenti, per elencare e scaricare il driver NVIDIA che scegli (e il programma che serve ad aprirlo), i componenti Microsoft che mancano ai giochi o un'app di Windows che rimetti, per la prova della linea che avvii tu e per il ping mostrato tra i dati del PC.
 
 **C'è il codice sorgente?** No. Qui trovi il programma, le note di versione e l'assistenza.
 
